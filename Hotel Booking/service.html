@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<!-- nav -->
+<nav class="navbar navbar-expand-lg bg-body-info bg-info-subtle sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand " href="/index.html"><img src="/asset/1.jpg" height="50px" width="50px" class="rounded-circle"  alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse  " id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/about us.html">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/Rooms & Booking.html">Rooms & Booking</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/service.html">Services</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/Travel Guide.html">Blog /Travel Guide</a>
+        </li>
+       
+          <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/contact.html">Contact</a>
+        </li>
+       
+       
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<section class="container my-5">
+
+  <!-- TITLE -->
+  <div class="text-center mb-5">
+    <h2 class="fw-bold">Our Services</h2>
+    <p class="text-muted">Enjoy premium services designed for your comfort</p>
+  </div>
+
+  <!-- SERVICES GRID -->
+  <div class="row g-4">
+
+    <!-- SERVICE CARD -->
+    <div class="col-md-3">
+      <div class="service-card text-center p-4 shadow-sm h-100">
+        <div class="icon mb-3">✈️</div>
+        <h5>Airport Pickup & Drop</h5>
+        <p class="text-muted small">Hassle-free airport transfers anytime.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="service-card text-center p-4 shadow-sm h-100">
+        <div class="icon mb-3">🗺️</div>
+        <h5>City Tour Packages</h5>
+        <p class="text-muted small">Explore top attractions with guided tours.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="service-card text-center p-4 shadow-sm h-100">
+        <div class="icon mb-3">🏢</div>
+        <h5>Conference & Events</h5>
+        <p class="text-muted small">Modern halls for meetings & events.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="service-card text-center p-4 shadow-sm h-100">
+        <div class="icon mb-3">🍽️</div>
+        <h5>Restaurant & Dining</h5>
+        <p class="text-muted small">Delicious meals from top chefs.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="service-card text-center p-4 shadow-sm h-100">
+        <div class="icon mb-3">💆</div>
+        <h5>Spa & Wellness</h5>
+        <p class="text-muted small">Relax with premium spa treatments.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="service-card text-center p-4 shadow-sm h-100">
+        <div class="icon mb-3">🧺</div>
+        <h5>Laundry & Housekeeping</h5>
+        <p class="text-muted small">Clean and fresh every day.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DETAILS / INTERACTIVE ACCORDION -->
+<section class="container my-5">
+  <h3 class="text-center fw-bold mb-4">Service Details</h3>
+
+  <div class="accordion" id="serviceAccordion">
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#one">
+          Airport Pickup & Drop
+        </button>
+      </h2>
+      <div id="one" class="accordion-collapse collapse show" data-bs-parent="#serviceAccordion">
+        <div class="accordion-body">
+          24/7 airport pickup and drop with comfortable vehicles and professional drivers.
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two">
+          City Tour Packages
+        </button>
+      </h2>
+      <div id="two" class="accordion-collapse collapse" data-bs-parent="#serviceAccordion">
+        <div class="accordion-body">
+          Guided tours covering top attractions with expert guides.
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+          Conference & Events
+        </button>
+      </h2>
+      <div id="three" class="accordion-collapse collapse" data-bs-parent="#serviceAccordion">
+        <div class="accordion-body">
+          Fully equipped conference halls for business and social events.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+.service-card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, #0d6efd, #0dcaf0);
+  color: white;
+}
+.service-card:hover p {
+  color: #f1f1f1;
+}
+
+.icon {
+  font-size: 40px;
+  transition: 0.3s;
+}
+
+.service-card:hover .icon {
+  transform: scale(1.2);
+}
+
+/* Smooth accordion */
+.accordion-button {
+  font-weight: 500;
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="bg-dark text-light text-center py-3 mt-5">
+  <div class="container">
+    <p class="mb-1 fw-semibold">HOTEL BOOKING</p>
+    <small class="text-secondary">© 2026 All rights reserved by Rayem</small>
+  </div>
+</footer>
+
+  </body>
+</html>
